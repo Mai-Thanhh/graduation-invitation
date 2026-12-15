@@ -1,0 +1,182 @@
+// =====================================================
+// CHỈNH NỘI DUNG THIỆP TẠI FILE NÀY - KHÔNG CẦN SỬA HTML
+// Thay phần chữ trong dấu nháy kép bằng thông tin của bạn.
+// =====================================================
+const INVITATION = {
+  graduateName: "[NGUYỄN NGỌC MAI THANH]",
+  graduateMajor: "[MẠNG MÁY TÍNH VÀ TRUYỀN THÔNG DỮ LIỆU
+Trường Đại học Giao Thông Vận Tải TPHCM]",
+  eventDate: "[27 / 12 / 2026]",
+  eventTime: "[12:00-16:00]",
+  eventVenue: "[Sân trường Đại học Giao Thông Vận Tải TPHCM]",
+  schoolName: "[Trường Đại học Giao Thông Vận Tải TPHCM]",
+  schoolAddress: "[02, Võ Oanh, Thạnh Mỹ Tây, TPHCM]",
+  year: "2026"
+};
+
+THIỆP MỜI TỐT NGHIỆP - HƯỚNG DẪN CHỈNH SỬA
+
+1. Mở file content.js bằng Notepad hoặc VS Code.
+2. Thay các nội dung trong dấu ngoặc vuông bằng tên, ngành, ngày, giờ, địa điểm và địa chỉ thật.
+3. Thay ảnh bản đồ:
+   - Chuẩn bị ảnh bản đồ trường dạng JPG hoặc PNG.
+   - Chép ảnh vào thư mục assets.
+   - Đổi tên ảnh thành campus-map.jpg (hoặc .png).
+   - Mở index.html, tìm campus-map-placeholder.svg và đổi thành campus-map.jpg (hoặc .png).
+4. Mở index.html bằng Chrome để xem thử.
+
+5. TÊN NGƯỜI NHẬN RIÊNG THEO TỪNG LINK:
+   - Sau khi website được đăng lên GitHub Pages, sao chép link gốc của website.
+   - Thêm ?to=Ten%20Nguoi%20Nhan vào cuối link. Ví dụ:
+     https://TEN-GITHUB-CUA-BAN.github.io/graduation-invitation/?to=Minh%20Anh
+   - Thay Minh%20Anh bằng tên người nhận. Dùng %20 thay cho dấu cách.
+   - Mỗi người có thể nhận một link khác nhau; không cần tạo website mới.
+   - Nếu mở link gốc không có ?to=..., thiệp sẽ hiện “Quý bạn”.
+
+ĐƯA WEBSITE LÊN MẠNG MIỄN PHÍ:
+- Tạo tài khoản GitHub.
+- Tạo repository mới, ví dụ: graduation-invitation.
+- Tải toàn bộ file và thư mục trong gói này lên repository.
+- Vào Settings > Pages.
+- Ở Build and deployment, chọn Deploy from a branch.
+- Chọn branch main và folder /(root), nhấn Save.
+- Đợi GitHub Pages xuất bản và mở đường link được cung cấp.
+
+LƯU Ý:
+- Giữ nguyên cấu trúc thư mục và các tên file.
+- Không cần cài thư viện hay framework.
+- Website hoạt động trên điện thoại và máy tính.
+- Hai nút XEM BẢN ĐỒ / QUAY LẠI THƯ MỜI đã được lập trình chuyển trang dạng slide.
+
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf7f4">
+  <title>Thư mời lễ tốt nghiệp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="site-shell">
+    <div class="topline"><span>GRADUATION DAY</span><span id="yearLabel">2026</span></div>
+
+    <section class="page page-invitation active" id="invitation" aria-label="Thư mời">
+      <div class="flower flower-one">✿</div>
+      <div class="flower flower-two">❀</div>
+      <p class="eyebrow">A little celebration, a big milestone</p>
+      <div class="hero-art" aria-hidden="true">
+        <span class="sparkle s1">✧</span><span class="cap">▱</span><span class="sparkle s2">✦</span>
+      </div>
+      <p class="eyebrow">TRÂN TRỌNG KÍNH MỜI</p>
+      <h1>THƯ MỜI<br><span>LỄ TỐT NGHIỆP</span></h1>
+      <div class="fine-line"></div>
+      <p class="recipient-line">Thân gửi <strong id="recipientName">Quý bạn</strong></p>
+      <p class="intro">Một chặng đường khép lại, một hành trình mới bắt đầu.<br>Mình rất vui nếu bạn có thể đến chung vui trong ngày đặc biệt này.</p>
+      <h2 id="graduateName">[HỌ VÀ TÊN]</h2>
+      <p class="major" id="graduateMajor">[NGÀNH HỌC · TÊN TRƯỜNG]</p>
+
+      <div class="details">
+        <div><span>NGÀY</span><strong id="eventDate">[NGÀY / THÁNG / NĂM]</strong></div>
+        <div><span>THỜI GIAN</span><strong id="eventTime">[GIỜ]</strong></div>
+        <div><span>ĐỊA ĐIỂM</span><strong id="eventVenue">[ĐỊA ĐIỂM / HỘI TRƯỜNG]</strong></div>
+      </div>
+      <button class="primary-btn" id="toMap">XEM BẢN ĐỒ <span>→</span></button>
+      <p class="footnote">Sự hiện diện của bạn là niềm vui của mình ♡</p>
+    </section>
+
+    <section class="page page-map" id="mapPage" aria-label="Bản đồ" aria-hidden="true">
+      <p class="eyebrow">SEE YOU THERE</p>
+      <h1>ĐƯỜNG ĐẾN<br><span>BUỔI LỄ</span></h1>
+      <p class="map-caption">Mình đã chuẩn bị sẵn bản đồ để bạn dễ dàng tìm đường.</p>
+      <figure class="map-frame">
+        <img id="campusMap" src="assets/campus-map-placeholder.svg" alt="Ảnh bản đồ trường học">
+      </figure>
+      <h2 id="schoolName">[TÊN TRƯỜNG]</h2>
+      <p class="address" id="schoolAddress">[ĐỊA CHỈ TRƯỜNG]</p>
+      <button class="secondary-btn" id="backToInvite">← QUAY LẠI THƯ MỜI</button>
+      <p class="footnote">Hẹn gặp bạn trong ngày đặc biệt nhé ♡</p>
+    </section>
+    <div class="page-dots" aria-label="Chuyển trang">
+      <button class="dot selected" id="dotInvite" aria-label="Trang thư mời"></button>
+      <button class="dot" id="dotMap" aria-label="Trang bản đồ"></button>
+    </div>
+  </main>
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+// Lấy tên người nhận từ đường link, ví dụ: ?to=Minh%20Anh
+const recipientParams = new URLSearchParams(window.location.search);
+const recipientName = (recipientParams.get("to") || "").trim();
+const recipientEl = document.getElementById("recipientName");
+if (recipientEl) recipientEl.textContent = recipientName || "Quý bạn";
+
+const fields = ["graduateName","graduateMajor","eventDate","eventTime","eventVenue","schoolName","schoolAddress"];
+fields.forEach(id => {
+  const el = document.getElementById(id);
+  if (el && INVITATION[id]) el.textContent = INVITATION[id];
+});
+document.getElementById("yearLabel").textContent = INVITATION.year || "2026";
+
+const invite = document.getElementById("invitation");
+const map = document.getElementById("mapPage");
+const dotInvite = document.getElementById("dotInvite");
+const dotMap = document.getElementById("dotMap");
+
+function showPage(which) {
+  const showMap = which === "map";
+  invite.classList.toggle("active", !showMap);
+  map.classList.toggle("active", showMap);
+  invite.setAttribute("aria-hidden", String(showMap));
+  map.setAttribute("aria-hidden", String(!showMap));
+  dotInvite.classList.toggle("selected", !showMap);
+  dotMap.classList.toggle("selected", showMap);
+}
+document.getElementById("toMap").addEventListener("click", () => showPage("map"));
+document.getElementById("backToInvite").addEventListener("click", () => showPage("invite"));
+dotInvite.addEventListener("click", () => showPage("invite"));
+dotMap.addEventListener("click", () => showPage("map"));
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--paper:#fbf7f4;--ink:#665653;--muted:#9b8580;--rose:#d9aaa9;--rose-dark:#b77f83;--line:#eadbd6}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 15% 12%,#f4e7e4 0,transparent 28%),radial-gradient(circle at 90% 85%,#f2e8df 0,transparent 30%),#f4efec;color:var(--ink);font-family:'DM Sans',sans-serif;display:grid;place-items:center;padding:22px}
+.site-shell{width:min(100%,480px);min-height:min(850px,calc(100vh - 44px));background:var(--paper);border:1px solid #eee2dd;border-radius:28px;box-shadow:0 24px 70px #6c51451c;position:relative;overflow:hidden;padding:25px 25px 22px;display:flex;flex-direction:column}
+.topline{display:flex;justify-content:space-between;color:#b49b95;font-size:10px;letter-spacing:.2em;font-weight:600}
+.page{display:none;flex:1;text-align:center;position:relative;flex-direction:column;align-items:center;justify-content:center;padding:20px 0 12px;animation:arrive .45s ease both}
+.page.active{display:flex}
+@keyframes arrive{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:translateX(0)}}
+.eyebrow{font-size:10px;letter-spacing:.24em;color:var(--rose-dark);font-weight:600;margin:12px 0}
+h1{font-family:'Playfair Display',serif;font-size:clamp(29px,8vw,40px);line-height:1.15;letter-spacing:.035em;font-weight:600;margin:5px 0 13px;color:#705b57}
+h1 span{color:var(--rose-dark)}
+.hero-art{height:100px;width:100%;display:grid;place-items:center;position:relative;color:var(--rose)}
+.cap{font-family:serif;font-size:82px;line-height:1;transform:rotate(-8deg);color:#c99a9b;text-shadow:0 5px 0 #ead8d5}
+.sparkle{position:absolute;font-size:25px;color:#c99a9b}.s1{left:26%;top:14px}.s2{right:25%;bottom:8px}
+.fine-line{width:54px;height:1px;background:var(--rose);margin:8px auto 15px}
+.recipient-line{font-family:'Playfair Display',serif;font-size:15px;color:#a1847f;margin:0 0 9px}.recipient-line strong{display:inline-block;color:#b77f83;font-weight:600;font-size:18px;margin-left:4px}.intro{font-size:12px;line-height:1.8;color:#927d78;margin:0 0 16px}
+h2{font-family:'Playfair Display',serif;font-size:23px;font-weight:600;margin:7px 0;color:#795f5c}
+.major{font-size:11px;letter-spacing:.08em;color:#a48d87;margin:0 0 19px}
+.details{width:100%;border:1px solid var(--line);border-radius:16px;padding:5px 16px;background:#fffaf8;margin:0 0 18px;text-align:left}
+.details div{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid #f0e6e2}
+.details div:last-child{border:0}
+.details span{font-size:9px;letter-spacing:.15em;color:#ad918d;font-weight:600;flex-shrink:0}
+.details strong{font-size:11px;font-weight:500;text-align:right;color:#725d59}
+button{font:inherit;cursor:pointer}
+.primary-btn,.secondary-btn{border:0;border-radius:999px;padding:13px 22px;letter-spacing:.12em;font-size:10px;font-weight:600;transition:transform .2s,background .2s}
+.primary-btn{background:#c99094;color:white;box-shadow:0 7px 18px #c9909433}
+.secondary-btn{background:#f0e2de;color:#886b68}
+.primary-btn:hover,.secondary-btn:hover{transform:translateY(-2px)}
+.primary-btn span{font-size:15px;margin-left:8px}
+.footnote{font-family:'Playfair Display',serif;font-style:italic;color:#b19a94;font-size:12px;margin:17px 0 0}
+.flower{position:absolute;color:#e2c2bd;opacity:.7;font-size:34px}.flower-one{left:0;top:15%}.flower-two{right:2px;bottom:17%;font-size:27px}
+.page-map{justify-content:flex-start;padding-top:50px}
+.map-caption{font-size:12px;color:#947f79;line-height:1.7;margin:2px 0 18px}
+.map-frame{width:100%;height:245px;margin:0 0 15px;padding:8px;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}
+.map-frame img{width:100%;height:100%;object-fit:cover;border-radius:11px;display:block}
+.address{font-size:12px;color:#947f79;line-height:1.6;margin:0 0 20px}
+.page-dots{display:flex;justify-content:center;gap:8px;padding-top:12px}
+.dot{width:7px;height:7px;border:0;border-radius:50%;background:#e5d4d0;padding:0}
+.dot.selected{width:22px;border-radius:10px;background:#c99094}
+@media(max-height:760px){.site-shell{min-height:calc(100vh - 24px);padding:18px 22px}.page{padding-top:8px}.hero-art{height:65px}.cap{font-size:62px}.intro{margin-bottom:9px}.major{margin-bottom:12px}.details{margin-bottom:12px}.map-frame{height:190px}}
