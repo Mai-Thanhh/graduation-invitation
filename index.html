@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf7f4">
+  <title>Thư mời lễ tốt nghiệp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="site-shell">
+    <div class="topline"><span>GRADUATION DAY</span><span id="yearLabel">2026</span></div>
+
+    <section class="page page-invitation active" id="invitation" aria-label="Thư mời">
+      <div class="flower flower-one">✿</div>
+      <div class="flower flower-two">❀</div>
+      <p class="eyebrow">A little celebration, a big milestone</p>
+      <div class="hero-art" aria-hidden="true">
+        <span class="sparkle s1">✧</span><span class="cap">▱</span><span class="sparkle s2">✦</span>
+      </div>
+      <p class="eyebrow">TRÂN TRỌNG KÍNH MỜI</p>
+      <h1>THƯ MỜI<br><span>LỄ TỐT NGHIỆP</span></h1>
+      <div class="fine-line"></div>
+      <p class="recipient-line">Thân gửi <strong id="recipientName">Quý bạn</strong></p>
+      <p class="intro">Một chặng đường khép lại, một hành trình mới bắt đầu.<br>Mình rất vui nếu bạn có thể đến chung vui trong ngày đặc biệt này.</p>
+      <h2 id="graduateName">[HỌ VÀ TÊN]</h2>
+      <p class="major" id="graduateMajor">[NGÀNH HỌC · TÊN TRƯỜNG]</p>
+
+      <div class="details">
+        <div><span>NGÀY</span><strong id="eventDate">[NGÀY / THÁNG / NĂM]</strong></div>
+        <div><span>THỜI GIAN</span><strong id="eventTime">[GIỜ]</strong></div>
+        <div><span>ĐỊA ĐIỂM</span><strong id="eventVenue">[ĐỊA ĐIỂM / HỘI TRƯỜNG]</strong></div>
+      </div>
+      <button class="primary-btn" id="toMap">XEM BẢN ĐỒ <span>→</span></button>
+      <p class="footnote">Sự hiện diện của bạn là niềm vui của mình ♡</p>
+    </section>
+
+    <section class="page page-map" id="mapPage" aria-label="Bản đồ" aria-hidden="true">
+      <p class="eyebrow">SEE YOU THERE</p>
+      <h1>ĐƯỜNG ĐẾN<br><span>BUỔI LỄ</span></h1>
+      <p class="map-caption">Mình đã chuẩn bị sẵn bản đồ để bạn dễ dàng tìm đường.</p>
+      <figure class="map-frame">
+        <img id="campusMap" src="assets/campus-map-placeholder.svg" alt="Ảnh bản đồ trường học">
+      </figure>
+      <h2 id="schoolName">[TÊN TRƯỜNG]</h2>
+      <p class="address" id="schoolAddress">[ĐỊA CHỈ TRƯỜNG]</p>
+      <button class="secondary-btn" id="backToInvite">← QUAY LẠI THƯ MỜI</button>
+      <p class="footnote">Hẹn gặp bạn trong ngày đặc biệt nhé ♡</p>
+    </section>
+    <div class="page-dots" aria-label="Chuyển trang">
+      <button class="dot selected" id="dotInvite" aria-label="Trang thư mời"></button>
+      <button class="dot" id="dotMap" aria-label="Trang bản đồ"></button>
+    </div>
+  </main>
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

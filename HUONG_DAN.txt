@@ -1,0 +1,33 @@
+THIỆP MỜI TỐT NGHIỆP - HƯỚNG DẪN CHỈNH SỬA
+
+1. Mở file content.js bằng Notepad hoặc VS Code.
+2. Thay các nội dung trong dấu ngoặc vuông bằng tên, ngành, ngày, giờ, địa điểm và địa chỉ thật.
+3. Thay ảnh bản đồ:
+   - Chuẩn bị ảnh bản đồ trường dạng JPG hoặc PNG.
+   - Chép ảnh vào thư mục assets.
+   - Đổi tên ảnh thành campus-map.jpg (hoặc .png).
+   - Mở index.html, tìm campus-map-placeholder.svg và đổi thành campus-map.jpg (hoặc .png).
+4. Mở index.html bằng Chrome để xem thử.
+
+5. TÊN NGƯỜI NHẬN RIÊNG THEO TỪNG LINK:
+   - Sau khi website được đăng lên GitHub Pages, sao chép link gốc của website.
+   - Thêm ?to=Ten%20Nguoi%20Nhan vào cuối link. Ví dụ:
+     https://TEN-GITHUB-CUA-BAN.github.io/graduation-invitation/?to=Minh%20Anh
+   - Thay Minh%20Anh bằng tên người nhận. Dùng %20 thay cho dấu cách.
+   - Mỗi người có thể nhận một link khác nhau; không cần tạo website mới.
+   - Nếu mở link gốc không có ?to=..., thiệp sẽ hiện “Quý bạn”.
+
+ĐƯA WEBSITE LÊN MẠNG MIỄN PHÍ:
+- Tạo tài khoản GitHub.
+- Tạo repository mới, ví dụ: graduation-invitation.
+- Tải toàn bộ file và thư mục trong gói này lên repository.
+- Vào Settings > Pages.
+- Ở Build and deployment, chọn Deploy from a branch.
+- Chọn branch main và folder /(root), nhấn Save.
+- Đợi GitHub Pages xuất bản và mở đường link được cung cấp.
+
+LƯU Ý:
+- Giữ nguyên cấu trúc thư mục và các tên file.
+- Không cần cài thư viện hay framework.
+- Website hoạt động trên điện thoại và máy tính.
+- Hai nút XEM BẢN ĐỒ / QUAY LẠI THƯ MỜI đã được lập trình chuyển trang dạng slide.
