@@ -3,12 +3,13 @@
 // Thay phần chữ trong dấu nháy kép bằng thông tin của bạn.
 // =====================================================
 const INVITATION = {
-  graduateName: "[HỌ VÀ TÊN]",
-  graduateMajor: "[NGÀNH HỌC · TÊN TRƯỜNG]",
-  eventDate: "[NGÀY / THÁNG / NĂM]",
-  eventTime: "[GIỜ]",
-  eventVenue: "[ĐỊA ĐIỂM / HỘI TRƯỜNG]",
-  schoolName: "[TÊN TRƯỜNG]",
-  schoolAddress: "[ĐỊA CHỈ TRƯỜNG]",
+  graduateName: "[NGUYỄN NGỌC MAI THANH]",
+  graduateMajor: "[MẠNG MÁY TÍNH VÀ TRUYỀN THÔNG DỮ LIỆU - Trường Đại học Giao Thông Vận Tải TPHCM]",
+  eventDate: "[27 / 12 / 2026]",
+  eventTime: "[12:00-16:00]",
+  eventVenue: "[Sân trường Đại học Giao Thông Vận Tải TPHCM]",
+  schoolName: "[Trường Đại học Giao Thông Vận Tải TPHCM]",
+  schoolAddress: "[02, Võ Oanh, Thạnh Mỹ Tây, TPHCM]",
   year: "2026"
 };
+
