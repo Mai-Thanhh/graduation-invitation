@@ -36,7 +36,7 @@ button{font:inherit;cursor:pointer}
 .page-map{justify-content:flex-start;padding-top:22px}
 .map-caption{font-size:12px;color:#947f79;line-height:1.6;margin:2px 0 12px}
 .map-frame {
-  width: 82%;               /* thu hẹp chiều ngang so với khung thiệp (có thể đổi 75% - 90%) */
+  width: 75%;               
   max-width: 340px;         /* giới hạn bề ngang tối đa */
   aspect-ratio: 4 / 5;      /* giữ tỉ lệ gọn cho ảnh sơ đồ dọc */
   height: auto;
