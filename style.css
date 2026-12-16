@@ -4,38 +4,64 @@
 body{margin:0;min-height:100vh;background:radial-gradient(circle at 15% 12%,#f4e7e4 0,transparent 28%),radial-gradient(circle at 90% 85%,#f2e8df 0,transparent 30%),#f4efec;color:var(--ink);font-family:'DM Sans',sans-serif;display:grid;place-items:center;padding:22px}
 .site-shell{width:min(100%,480px);min-height:min(850px,calc(100vh - 44px));background:var(--paper);border:1px solid #eee2dd;border-radius:28px;box-shadow:0 24px 70px #6c51451c;position:relative;overflow:hidden;padding:25px 25px 22px;display:flex;flex-direction:column}
 .topline{display:flex;justify-content:space-between;color:#b49b95;font-size:10px;letter-spacing:.2em;font-weight:600}
-.page{display:none;flex:1;text-align:center;position:relative;flex-direction:column;align-items:center;justify-content:center;padding:20px 0 12px;animation:arrive .45s ease both}
+.page{display:none;flex:1;text-align:center;position:relative;flex-direction:column;align-items:center;justify-content:center;padding:16px 0 10px;animation:arrive .45s ease both}
 .page.active{display:flex}
 @keyframes arrive{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:translateX(0)}}
-.eyebrow{font-size:10px;letter-spacing:.24em;color:var(--rose-dark);font-weight:600;margin:12px 0}
-h1{font-family:'Playfair Display',serif;font-size:clamp(29px,8vw,40px);line-height:1.15;letter-spacing:.035em;font-weight:600;margin:5px 0 13px;color:#705b57}
+.eyebrow{font-size:10px;letter-spacing:.24em;color:var(--rose-dark);font-weight:600;margin:10px 0}
+h1{font-family:'Playfair Display',serif;font-size:clamp(28px,7.5vw,38px);line-height:1.15;letter-spacing:.035em;font-weight:600;margin:4px 0 12px;color:#705b57}
 h1 span{color:var(--rose-dark)}
-.hero-art{height:100px;width:100%;display:grid;place-items:center;position:relative;color:var(--rose)}
-.cap{font-family:serif;font-size:82px;line-height:1;transform:rotate(-8deg);color:#c99a9b;text-shadow:0 5px 0 #ead8d5}
+.hero-art{height:95px;width:100%;display:grid;place-items:center;position:relative;color:var(--rose)}
+.cap{font-family:serif;font-size:78px;line-height:1;transform:rotate(-8deg);color:#c99a9b;text-shadow:0 5px 0 #ead8d5}
 .sparkle{position:absolute;font-size:25px;color:#c99a9b}.s1{left:26%;top:14px}.s2{right:25%;bottom:8px}
-.fine-line{width:54px;height:1px;background:var(--rose);margin:8px auto 15px}
-.recipient-line{font-family:'Playfair Display',serif;font-size:15px;color:#a1847f;margin:0 0 9px}.recipient-line strong{display:inline-block;color:#b77f83;font-weight:600;font-size:18px;margin-left:4px}.intro{font-size:12px;line-height:1.8;color:#927d78;margin:0 0 16px}
-h2{font-family:'Playfair Display',serif;font-size:23px;font-weight:600;margin:7px 0;color:#795f5c}
-.major{font-size:11px;letter-spacing:.08em;color:#a48d87;margin:0 0 19px}
-.details{width:100%;border:1px solid var(--line);border-radius:16px;padding:5px 16px;background:#fffaf8;margin:0 0 18px;text-align:left}
+.fine-line{width:54px;height:1px;background:var(--rose);margin:8px auto 14px}
+.recipient-line{font-family:'Playfair Display',serif;font-size:15px;color:#a1847f;margin:0 0 8px}.recipient-line strong{display:inline-block;color:#b77f83;font-weight:600;font-size:18px;margin-left:4px}.intro{font-size:12px;line-height:1.8;color:#927d78;margin:0 0 14px}
+h2{font-family:'Playfair Display',serif;font-size:22px;font-weight:600;margin:6px 0;color:#795f5c}
+.major{font-size:11px;letter-spacing:.08em;color:#a48d87;margin:0 0 16px}
+.details{width:100%;border:1px solid var(--line);border-radius:16px;padding:5px 16px;background:#fffaf8;margin:0 0 16px;text-align:left}
 .details div{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid #f0e6e2}
 .details div:last-child{border:0}
 .details span{font-size:9px;letter-spacing:.15em;color:#ad918d;font-weight:600;flex-shrink:0}
 .details strong{font-size:11px;font-weight:500;text-align:right;color:#725d59}
 button{font:inherit;cursor:pointer}
-.primary-btn,.secondary-btn{border:0;border-radius:999px;padding:13px 22px;letter-spacing:.12em;font-size:10px;font-weight:600;transition:transform .2s,background .2s}
+.primary-btn,.secondary-btn{border:0;border-radius:999px;padding:12px 20px;letter-spacing:.1em;font-size:10px;font-weight:600;transition:transform .2s,background .2s}
 .primary-btn{background:#c99094;color:white;box-shadow:0 7px 18px #c9909433}
 .secondary-btn{background:#f0e2de;color:#886b68}
 .primary-btn:hover,.secondary-btn:hover{transform:translateY(-2px)}
-.primary-btn span{font-size:15px;margin-left:8px}
-.footnote{font-family:'Playfair Display',serif;font-style:italic;color:#b19a94;font-size:12px;margin:17px 0 0}
+.primary-btn span{font-size:14px;margin-left:6px}
+.footnote{font-family:'Playfair Display',serif;font-style:italic;color:#b19a94;font-size:12px;margin:14px 0 0}
 .flower{position:absolute;color:#e2c2bd;opacity:.7;font-size:34px}.flower-one{left:0;top:15%}.flower-two{right:2px;bottom:17%;font-size:27px}
-.page-map{justify-content:flex-start;padding-top:50px}
-.map-caption{font-size:12px;color:#947f79;line-height:1.7;margin:2px 0 18px}
-.map-frame{width:100%;height:245px;margin:0 0 15px;padding:8px;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}
+
+/* TRANG BẢN ĐỒ */
+.page-map{justify-content:flex-start;padding-top:26px}
+.map-caption{font-size:12px;color:#947f79;line-height:1.6;margin:2px 0 14px}
+.map-frame{width:100%;height:210px;margin:0 0 12px;padding:8px;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}
 .map-frame img{width:100%;height:100%;object-fit:cover;border-radius:11px;display:block}
-.address{font-size:12px;color:#947f79;line-height:1.6;margin:0 0 20px}
-.page-dots{display:flex;justify-content:center;gap:8px;padding-top:12px}
+.address{font-size:12px;color:#947f79;line-height:1.5;margin:0 0 14px}
+
+/* KHỐI CHỌN XE MÁY / BOOK XE */
+.transport-box{width:100%;background:#fffaf8;border:1px solid var(--line);border-radius:18px;padding:12px 14px;margin:0 0 14px}
+.transport-label{font-size:10px;letter-spacing:.16em;color:var(--rose-dark);font-weight:600;margin:0 0 10px}
+.transport-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.transport-btn{padding:12px 10px;font-size:10px;letter-spacing:.08em;display:flex;align-items:center;justify-content:center;gap:5px}
+
+/* TRANG 3: BÃI GIỮ XE & LIÊN HỆ */
+.page-parking{justify-content:flex-start;padding-top:22px}
+.parking-list{width:100%;display:flex;flex-direction:column;gap:10px;margin:0 0 14px;text-align:left}
+.parking-item{background:#fffaf8;border:1px solid var(--line);border-radius:16px;padding:12px 15px}
+.parking-item-title{font-size:12px;font-weight:600;color:#725d59;margin:0 0 4px;display:flex;align-items:center;gap:6px}
+.parking-item-addr{font-size:12px;color:#8c746f;line-height:1.5;margin:0}
+.parking-item-note{font-size:11px;color:#b0948e;font-style:italic;margin:4px 0 0}
+
+.contact-card{width:100%;background:#fdf4f2;border:1px solid #e6cbc7;border-radius:18px;padding:14px 15px;margin:0 0 16px;text-align:left}
+.contact-caption{font-size:12px;line-height:1.65;color:#6f5955;margin:0 0 12px;font-weight:500}
+.call-buttons{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.call-btn{display:flex;align-items:center;justify-content:center;text-decoration:none;background:#c99094;color:#fff;font-size:10px;font-weight:600;padding:10px 8px;border-radius:999px;letter-spacing:.03em;transition:transform .2s}
+.call-btn-alt{background:#8f726e}
+.call-btn:hover{transform:translateY(-1px)}
+
+.nav-row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+
+.page-dots{display:flex;justify-content:center;gap:8px;padding-top:10px}
 .dot{width:7px;height:7px;border:0;border-radius:50%;background:#e5d4d0;padding:0}
 .dot.selected{width:22px;border-radius:10px;background:#c99094}
-@media(max-height:760px){.site-shell{min-height:calc(100vh - 24px);padding:18px 22px}.page{padding-top:8px}.hero-art{height:65px}.cap{font-size:62px}.intro{margin-bottom:9px}.major{margin-bottom:12px}.details{margin-bottom:12px}.map-frame{height:190px}}
+@media(max-height:760px){.site-shell{min-height:calc(100vh - 24px);padding:18px 20px}.page{padding-top:8px}.hero-art{height:65px}.cap{font-size:62px}.intro{margin-bottom:9px}.major{margin-bottom:12px}.details{margin-bottom:12px}.map-frame{height:165px}}

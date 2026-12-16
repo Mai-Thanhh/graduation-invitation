@@ -11,6 +11,7 @@
   <main class="site-shell">
     <div class="topline"><span>GRADUATION DAY</span><span id="yearLabel">2026</span></div>
 
+    <!-- TRANG 1: THƯ MỜI -->
     <section class="page page-invitation active" id="invitation" aria-label="Thư mời">
       <div class="flower flower-one">✿</div>
       <div class="flower flower-two">❀</div>
@@ -31,10 +32,11 @@
         <div><span>THỜI GIAN</span><strong id="eventTime">[GIỜ]</strong></div>
         <div><span>ĐỊA ĐIỂM</span><strong id="eventVenue">[ĐỊA ĐIỂM / HỘI TRƯỜNG]</strong></div>
       </div>
-      <button class="primary-btn" id="toMap">XEM BẢN ĐỒ <span>→</span></button>
+      <button class="primary-btn" id="toMap">XEM BẢN ĐỒ & DI CHUYỂN <span>→</span></button>
       <p class="footnote">Sự hiện diện của bạn là niềm vui của mình ♡</p>
     </section>
 
+    <!-- TRANG 2: BẢN ĐỒ & CHỌN PHƯƠNG TIỆN -->
     <section class="page page-map" id="mapPage" aria-label="Bản đồ" aria-hidden="true">
       <p class="eyebrow">SEE YOU THERE</p>
       <h1>ĐƯỜNG ĐẾN<br><span>BUỔI LỄ</span></h1>
@@ -44,12 +46,49 @@
       </figure>
       <h2 id="schoolName">[TÊN TRƯỜNG]</h2>
       <p class="address" id="schoolAddress">[ĐỊA CHỈ TRƯỜNG]</p>
+
+      <div class="transport-box">
+        <p class="transport-label">BẠN DI CHUYỂN BẰNG GÌ?</p>
+        <div class="transport-actions">
+          <button class="primary-btn transport-btn" id="btnMotorbike">🏍️ XE MÁY</button>
+          <button class="primary-btn transport-btn" id="btnBookRide">🚕 BOOK XE ĐẾN</button>
+        </div>
+      </div>
+
       <button class="secondary-btn" id="backToInvite">← QUAY LẠI THƯ MỜI</button>
       <p class="footnote">Hẹn gặp bạn trong ngày đặc biệt nhé ♡</p>
     </section>
+
+    <!-- TRANG 3: BÃI GIỮ XE & LIÊN HỆ -->
+    <section class="page page-parking" id="parkingPage" aria-label="Bãi giữ xe và liên hệ" aria-hidden="true">
+      <p class="eyebrow" id="modeBadge">HƯỚNG DẪN DI CHUYỂN</p>
+      <h1 id="parkingHeading">BÃI GIỮ XE<br><span>& LIÊN HỆ</span></h1>
+      <p class="map-caption" id="modeSubCaption">Thông tin bãi gửi xe và số điện thoại hỗ trợ khi bạn tới trường.</p>
+
+      <div class="parking-list" id="parkingListContainer">
+        <!-- Render động từ content.js -->
+      </div>
+
+      <div class="contact-card">
+        <p class="contact-caption" id="contactCaption">
+          Khi đến trường hãy liên hệ với mình nhé 0704471107. Nếu các bạn không liên lạc được có thể gọi cho 0937558529 (sdt mẹ Thanh).
+        </p>
+        <div class="call-buttons">
+          <a class="call-btn" id="callMeBtn" href="tel:0704471107">📞 Gọi mình: 0704471107</a>
+          <a class="call-btn call-btn-alt" id="callMomBtn" href="tel:0937558529">📞 Mẹ Thanh: 0937558529</a>
+        </div>
+      </div>
+
+      <div class="nav-row">
+        <button class="secondary-btn" id="backToMap">← QUAY LẠI BẢN ĐỒ</button>
+        <button class="secondary-btn" id="backToInviteFromParking">VỀ THƯ MỜI</button>
+      </div>
+    </section>
+
     <div class="page-dots" aria-label="Chuyển trang">
       <button class="dot selected" id="dotInvite" aria-label="Trang thư mời"></button>
       <button class="dot" id="dotMap" aria-label="Trang bản đồ"></button>
+      <button class="dot" id="dotParking" aria-label="Trang bãi giữ xe và liên hệ"></button>
     </div>
   </main>
   <script src="content.js"></script>
