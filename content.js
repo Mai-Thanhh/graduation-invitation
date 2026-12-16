@@ -11,7 +11,7 @@ const INVITATION = {
   schoolName: "[TÊN TRƯỜNG]",
   schoolAddress: "[ĐỊA CHỈ TRƯỜNG]",
   year: "2026",
-}
+
   // 1. KHI KHÁCH CHỌN "XE MÁY" -> HIỂN THỊ BÃI GIỮ XE
   parkingTitle: "BÃI GIỮ XE MÁY",
   parkingList: [
