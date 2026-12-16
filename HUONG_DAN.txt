@@ -1,23 +1,9 @@
-THIỆP MỜI TỐT NGHIỆP - HƯỚNG DẪN CHỈNH SỬA
+THIỆP MỜI TỐT NGHIỆP - HƯỚNG DẪN CHỈNH SỬA (BẢN V3)
 
 1. Mở file content.js bằng Notepad hoặc VS Code.
-2. Thay các nội dung trong dấu ngoặc vuông bằng tên, ngành, ngày, giờ, địa điểm và địa chỉ thật.
-3. CHỈNH SỬA ĐỊA CHỈ BÃI GIỮ XE & SỐ ĐIỆN THOẠI:
-   - Mở file content.js, tìm mục `parkingList`.
-   - Sửa tên bãi xe (`name`), địa chỉ (`address`) và ghi chú (`note`).
-   - Bạn có thể thêm hoặc bớt bãi giữ xe bằng cách sao chép/xóa một khối `{ name: "...", address: "...", note: "..." }`.
-   - Dòng cap và 2 số điện thoại (0704471107 và 0937558529 - mẹ Thanh) đã được điền sẵn trong `content.js`, bạn có thể sửa bất kỳ lúc nào.
-4. Thay ảnh bản đồ:
-   - Chuẩn bị ảnh bản đồ trường dạng JPG hoặc PNG.
-   - Chép ảnh vào thư mục assets.
-   - Đổi tên ảnh thành campus-map.jpg (hoặc .png).
-   - Mở index.html, tìm campus-map-placeholder.svg và đổi thành campus-map.jpg (hoặc .png).
-5. Mở index.html bằng Chrome để xem thử.
-
-6. TÊN NGƯỜI NHẬN RIÊNG THEO TỪNG LINK:
-   - Sau khi website được đăng lên GitHub Pages, sao chép link gốc của website.
-   - Thêm ?to=Ten%20Nguoi%20Nhan vào cuối link. Ví dụ:
-     https://TEN-GITHUB-CUA-BAN.github.io/graduation-invitation/?to=Minh%20Anh
-   - Thay Minh%20Anh bằng tên người nhận. Dùng %20 thay cho dấu cách.
-   - Mỗi người có thể nhận một link khác nhau; không cần tạo website mới.
-   - Nếu mở link gốc không có ?to=..., thiệp sẽ hiện “Quý bạn”.
+2. Điền thông tin lễ tốt nghiệp và chỉnh sửa:
+   - parkingList / parkingTitle: thông tin bãi giữ xe khi khách chọn "Xe máy".
+   - gateList / gateTitle: thông tin cổng đón/trả khi khách chọn "Book xe đến".
+   - contactCaption, myPhone, momPhone: lời dặn và số điện thoại liên hệ.
+3. Ảnh sơ đồ trường đã được gắn sẵn tại assets/campus-map.jpg (từ ảnh bạn gửi). Nếu muốn đổi ảnh khác, chỉ cần ghi đè file này hoặc sửa src trong index.html.
+4. Mở index.html bằng Chrome để kiểm tra trước khi đăng GitHub Pages.

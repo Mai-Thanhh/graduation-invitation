@@ -11,17 +11,22 @@ fields.forEach(id => {
 });
 document.getElementById("yearLabel").textContent = INVITATION.year || "2026";
 
-// Render danh sách bãi giữ xe từ content.js
 const parkingContainer = document.getElementById("parkingListContainer");
-if (parkingContainer && Array.isArray(INVITATION.parkingList)) {
-  parkingContainer.innerHTML = INVITATION.parkingList.map(item => `
-    <div class="parking-item">
-      <p class="parking-item-title">📍 ${item.name}</p>
-      <p class="parking-item-addr">${item.address}</p>
-      ${item.note ? `<p class="parking-item-note">${item.note}</p>` : ""}
-    </div>
-  `).join("");
+
+function renderTransportList(list) {
+  if (!parkingContainer) return;
+  parkingContainer.innerHTML = Array.isArray(list)
+    ? list.map(item => `
+        <div class="parking-item">
+          <p class="parking-item-title">📍 ${item.name}</p>
+          <p class="parking-item-addr">${item.address}</p>
+          ${item.note ? `<p class="parking-item-note">${item.note}</p>` : ""}
+        </div>
+      `).join("")
+    : "";
 }
+
+renderTransportList(INVITATION.parkingList);
 
 // Cập nhật thông tin liên hệ từ content.js
 const contactCaptionEl = document.getElementById("contactCaption");
@@ -59,19 +64,22 @@ function showPage(which, transportMode) {
     dots[key].classList.toggle("selected", isTarget);
   });
 
-  // Tùy chỉnh tiêu đề/ghi chú nhẹ khi khách bấm "Xe máy" hoặc "Book xe đến"
   if (which === "parking") {
+    const isBook = transportMode === "book";
+    const list = isBook ? INVITATION.gateList : INVITATION.parkingList;
     const badge = document.getElementById("modeBadge");
     const heading = document.getElementById("parkingHeading");
     const subCaption = document.getElementById("modeSubCaption");
 
-    if (transportMode === "book") {
+    renderTransportList(list);
+
+    if (isBook) {
       badge.textContent = "ĐI XE CÔNG NGHỆ / TAXI";
-      heading.innerHTML = "ĐIỂM ĐÓN TRẢ<br><span>& LIÊN HỆ</span>";
-      subCaption.textContent = INVITATION.ridePickupNote || "Bạn có thể đặt xe đến cổng trường theo địa chỉ bên dưới và gọi cho mình khi tới nơi nhé.";
+      heading.innerHTML = `${INVITATION.gateTitle || "CỔNG ĐÓN / TRẢ KHÁCH"}<br><span>& LIÊN HỆ</span>`;
+      subCaption.textContent = INVITATION.ridePickupNote || "Chọn cổng phù hợp để đặt xe đến trường nhé.";
     } else {
       badge.textContent = "DI CHUYỂN BẰNG XE MÁY";
-      heading.innerHTML = "BÃI GIỮ XE<br><span>& LIÊN HỆ</span>";
+      heading.innerHTML = `${INVITATION.parkingTitle || "BÃI GIỮ XE MÁY"}<br><span>& LIÊN HỆ</span>`;
       subCaption.textContent = "Danh sách các bãi gửi xe gần trường để bạn thuận tiện gửi xe:";
     }
   }
