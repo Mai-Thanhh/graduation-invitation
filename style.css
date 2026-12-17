@@ -74,6 +74,9 @@ button{font:inherit;cursor:pointer}
 
 .nav-row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
 
+.top-right{display:flex;align-items:center;gap:10px}
+.music-btn{border:1px solid var(--line);background:#fffaf8;color:var(--rose-dark);border-radius:999px;padding:4px 10px;font-size:9px;font-weight:600;letter-spacing:.08em;transition:background .2s,color .2s}
+.music-btn.playing{background:#c99094;color:#fff;border-color:#c99094}
 .page-dots{display:flex;justify-content:center;gap:8px;padding-top:10px}
 .dot{width:7px;height:7px;border:0;border-radius:50%;background:#e5d4d0;padding:0}
 .dot.selected{width:22px;border-radius:10px;background:#c99094}
