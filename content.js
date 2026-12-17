@@ -3,27 +3,32 @@
 // Thay phần chữ trong dấu nháy kép bằng thông tin của bạn.
 // =====================================================
 const INVITATION = {
-  graduateName: "[HỌ VÀ TÊN]",
-  graduateMajor: "[NGÀNH HỌC · TÊN TRƯỜNG]",
-  eventDate: "[NGÀY / THÁNG / NĂM]",
-  eventTime: "[GIỜ]",
-  eventVenue: "[ĐỊA ĐIỂM / HỘI TRƯỜNG]",
-  schoolName: "[TÊN TRƯỜNG]",
-  schoolAddress: "[ĐỊA CHỈ TRƯỜNG]",
+  graduateName: "NGUYỄN NGỌC MAI THANH",
+  graduateMajor: "MẠNG MÁY TÍNH VÀ TRUYỀN THÔNG DỮ LIỆU",
+  eventDate: "27/12/2026",
+  eventTime: "13:00-15:00",
+  eventVenue: "Cổng 1, Trường Đại Học Giao Thông Vận Tải HCM",
+  schoolName: " Trường Đại Học Giao Thông Vận Tải HCM",
+  schoolAddress: "02, Võ Oanh, p. Thạnh Mỹ Tây, TPHCM",
   year: "2026",
 
   // 1. KHI KHÁCH CHỌN "XE MÁY" -> HIỂN THỊ BÃI GIỮ XE
   parkingTitle: "BÃI GIỮ XE MÁY",
   parkingList: [
     {
-      name: "Nhà xe khu vực Cổng 1 – Cổng 2",
-      address: "Mặt Đường Võ Oanh (giữa Cổng 1 và Cổng 2, gần Khu nhà A)",
-      note: "Thuận tiện nếu đi từ hướng Cổng 1 hoặc Cổng 2"
+      name: "Bãi xe A.Tứ",
+      address: "24/5/3, Võ Oanh, Thạnh Mỹ Tây, HCM",
+      note: "Đi bộ đến trường khoảng 5-7p. Giá gửi 5-10k/chiếc (theo tui tìm hiểu)"
     },
     {
-      name: "Nhà xe khu vực Cổng 2 – Cổng 3",
-      address: "Mặt Đường Võ Oanh (giữa Cổng 2 và Cổng 3, phía Khu nhà A / E)",
-      note: "Thuận tiện nếu đi từ hướng Cổng 3"
+      name: "Bãi giữ xe máy (không biết tên)",
+      address: "155, đường D5, Thạnh Mỹ Tây, HCM",
+      note: "Nằm gần cổng 4, di chuyển đến cổng 1-2-3 phải đi bộ đường vòng. Lộ trình: đi ngược ra Nguyễn Gia Trí, rồi quẹo vào Võ Oanh. Tốn 7-9p. Ý kiến số đông thì nhân viên ở đây thái độ khá cọc cằn, hời hợt."
+    },
+     {
+      name: "Các quán cf trên đường Võ Oanh",
+      address: "Đường Võ Oanh",
+      note: "Nếu các bạn không ở lại lâu thì mua nước ở các tiệm cf, cửa hàng tiện lợi trên đường Võ Oanh (đối diện trường), gửi xe ở đó và di chuyển qua sẽ thuận lợi hơn!"
     }
   ],
 
@@ -31,20 +36,20 @@ const INVITATION = {
   gateTitle: "CỔNG ĐÓN / TRẢ KHÁCH",
   gateList: [
     {
-      name: "Cổng 1 / Cổng 2 / Cổng 3 – Đường Võ Oanh",
-      address: "[Nhập địa chỉ mặt tiền Đường Võ Oanh tương ứng]",
-      note: "Gần Khu nhà A và Sân trường"
+      name: "Cổng 1 – Đường Võ Oanh",
+      address: "02, Võ Oanh, p Thạnh Mỹ Tây, HCM",
+      note: "Mình sẽ đón bạn ở cổng này!"
     },
     {
-      name: "Cổng 4 – Đường D5",
-      address: "[Nhập địa chỉ mặt tiền Đường D5 tương ứng]",
-      note: "Gần Khu nhà D, Khu nhà B, Khu nhà C"
+      name: "Cổng 2 - Cổng 3",
+      address: "Cùng dãy với cổng 1",
+      note: "Nếu cổng 1 bị kẹt, bạn có thể đi bộ cỡ 30 ô gạch để tới 2 cổng này cho đỡ nhé!"
     }
   ],
-  ridePickupNote: "Chọn cổng phù hợp để đặt xe đến trường nhé.",
+  ridePickupNote: "Chọn cổng phù hợp để đặt xe đến trường nhóooo.",
 
   // 3. THÔNG TIN LIÊN HỆ
-  contactCaption: "Khi đến trường hãy liên hệ với mình nhé 0704471107. Nếu các bạn không liên lạc được có thể gọi cho 0937558529 (sdt mẹ Thanh).",
+  contactCaption: "Khi đến trường hãy liên hệ với mình nhen 0704471107. Nếu các bạn không liên lạc được có thể gọi cho 0937558529 (sdt mẹ Thanh).",
   myPhone: "0704471107",
   momPhone: "0937558529",
   momLabel: "Mẹ Thanh"
