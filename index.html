@@ -9,7 +9,13 @@
 </head>
 <body>
   <main class="site-shell">
-    <div class="topline"><span>GRADUATION DAY</span><span id="yearLabel">2026</span></div>
+    <div class="topline">
+      <span>GRADUATION DAY</span>
+      <div class="top-right">
+        <button type="button" class="music-btn" id="musicToggle" aria-label="Bật hoặc tắt nhạc">♪ Bật nhạc</button>
+        <span id="yearLabel">2026</span>
+      </div>
+    </div>
 
     <!-- TRANG 1: THƯ MỜI -->
     <section class="page page-invitation active" id="invitation" aria-label="Thư mời">
@@ -90,6 +96,8 @@
       <button class="dot" id="dotMap" aria-label="Trang bản đồ"></button>
       <button class="dot" id="dotParking" aria-label="Trang bãi giữ xe, cổng và liên hệ"></button>
     </div>
+
+    <audio id="bgMusic" src="assets/jvke-grad.mp3" loop preload="auto"></audio>
   </main>
   <script src="content.js"></script>
   <script src="script.js"></script>
