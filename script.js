@@ -95,3 +95,41 @@ document.getElementById("backToInviteFromParking").addEventListener("click", () 
 dots.invite.addEventListener("click", () => showPage("invite"));
 dots.map.addEventListener("click", () => showPage("map"));
 dots.parking.addEventListener("click", () => showPage("parking", "motorbike"));
+
+const bgMusic = document.getElementById("bgMusic");
+const musicToggle = document.getElementById("musicToggle");
+let isPlaying = false;
+
+function updateMusicButton() {
+  if (!musicToggle) return;
+  musicToggle.textContent = isPlaying ? "♫ Đang phát" : "♪ Bật nhạc";
+  musicToggle.classList.toggle("playing", isPlaying);
+}
+
+async function toggleMusic(forcePlay = false) {
+  if (!bgMusic) return;
+  try {
+    if (!isPlaying || forcePlay) {
+      await bgMusic.play();
+      isPlaying = true;
+    } else {
+      bgMusic.pause();
+      isPlaying = false;
+    }
+    updateMusicButton();
+  } catch (err) {
+    isPlaying = false;
+    updateMusicButton();
+  }
+}
+
+if (musicToggle) {
+  musicToggle.addEventListener("click", () => toggleMusic(false));
+}
+
+// Tự động bật nhạc ở lần tương tác đầu tiên của khách nếu chưa bật
+document.addEventListener("pointerdown", () => {
+  if (!isPlaying && bgMusic) {
+    toggleMusic(true);
+  }
+}, { once: true });
