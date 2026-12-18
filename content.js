@@ -6,7 +6,7 @@ const INVITATION = {
   graduateName: "NGUYỄN NGỌC MAI THANH",
   graduateMajor: "MẠNG MÁY TÍNH VÀ TRUYỀN THÔNG DỮ LIỆU",
   eventDate: "27/12/2026",
-  eventTime: "13:00-15:00",
+  eventTime: "15:00-17:00",
   eventVenue: "Cổng 1, Trường Đại Học Giao Thông Vận Tải HCM",
   schoolName: " Trường Đại Học Giao Thông Vận Tải HCM",
   schoolAddress: "02, Võ Oanh, p. Thạnh Mỹ Tây, TPHCM",
